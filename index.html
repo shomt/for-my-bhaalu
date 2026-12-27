@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8e7ec">
+  <meta name="description" content="A little world made with love, just for my Moti Bhaalu.">
+  <title>For My Moti Bhaalu — A Little World of Us</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="floating-hearts" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">♡ <span>our little world</span></a>
+    <button class="music-toggle" id="musicToggle" aria-label="Play or pause music">
+      <span class="music-icon">♫</span><span id="musicLabel">Play our song</span>
+    </button>
+    <audio id="loveSong" loop preload="none">
+      <source src="music/aarzu.mp3" type="audio/mpeg">
+    </audio>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-sparkle">✦ made with love, just for you ✦</div>
+      <div class="bear">🧸</div>
+      <p class="eyebrow">A LITTLE SURPRISE FOR MY FAVOURITE PERSON</p>
+      <h1>For My<br><em>Moti Bhaalu</em></h1>
+      <p class="subtitle">A Little World of Us</p>
+      <p class="hero-copy">Oye meri Bhaalu… apni Chijjiyan thodi der side mein rakho. Tumhare Babuu ne tumhare liye kuch banaya hai. ❤️</p>
+      <button class="primary-btn" id="beginBtn">Open your little surprise <span>♡</span></button>
+      <p class="scroll-note">ek chhoti si duniya, sirf humari ↓</p>
+    </section>
+
+    <section class="section intro hidden-section" id="story">
+      <p class="eyebrow">CHAPTER ONE · THE BEGINNING</p>
+      <h2>It all started at the <em>gym…</em></h2>
+      <div class="story-card">
+        <p>Maine tumhe pehli baar gym mein dekha tha. Tum apne mein rehti thi — aati thi, workout karti thi aur phir gayab. Kisi se zyada baat nahi, bas apni hi little world mein. Aur main sochta tha, <strong>“Itni shaant kyun rehti ho ye ladki?”</strong> 😂</p>
+        <p>Gym ka page follow karne ki wajah se tumhari ID suggestion mein aati rehti thi. Request bhejne ka sochta, phir ruk jaata — kahin tumhe creepy na lage. Phir ek din himmat karke request bhej hi di.</p>
+        <div class="chat-bubble"><span>My first message to you</span><strong>“Hey If I am not wrong hum same gym mein hai na 😂”</strong></div>
+        <p>Bas, isi message se baatein shuru hui. Dheere-dheere calls, endless conversations aur ek aisi dosti… jiska wait mujhe roz rehne laga.</p>
+      </div>
+    </section>
+
+    <section class="section hidden-section">
+      <p class="eyebrow">CHAPTER TWO · SOMEWHERE BETWEEN CALLS</p>
+      <h2>“Aap phone kaatiye…” <em>😂</em></h2>
+      <div class="story-card centered-card">
+        <div class="big-quote">“Aap phone kaatiye, aap phone kaatiye!”</div>
+        <p>Subah ke 4 baj jaate the, lekin humari baatein khatam hi nahi hoti thi. Shayad tabhi mujhe samajh aane laga tha ki tum meri day-to-day life ka kitna pyaara hissa banti ja rahi ho.</p>
+        <p>Main pehle hurt ho chuka tha, isliye feelings ko lekar darr bhi tha. Lekin tumhare saath waqt guzarta gaya, aur dil ne dheere-dheere apni baat keh hi di.</p>
+      </div>
+    </section>
+
+    <section class="section hidden-section">
+      <p class="eyebrow">CHAPTER THREE · THE FIRSTS</p>
+      <h2>Some moments stay <em>forever.</em></h2>
+      <div class="milestones">
+        <article class="milestone"><span class="milestone-icon">🌷</span><p class="date">26 MAY</p><h3>Our first meeting</h3><p>Park mein pehli baar mile. Saath bitaya hua woh waqt mere liye bahut special tha.</p></article>
+        <article class="milestone"><span class="milestone-icon">🫂</span><p class="date">THAT FIRST HUG</p><h3>Metro station</h3><p>Jab tumne pehli baar hug kiya… woh moment mere dil mein alag hi jagah bana gaya.</p></article>
+        <article class="milestone"><span class="milestone-icon">💋</span><p class="date">A LITTLE LATER</p><h3>Our first kiss</h3><p>Picnic Spot Park. Ek aur memory jo humari story ka hamesha pyaara hissa rahegi.</p></article>
+        <article class="milestone"><span class="milestone-icon">❤️</span><p class="date">30 JUNE</p><h3>We chose each other</h3><p>Finally, humne ek doosre ko propose kiya. Aur humari story ka ek naya chapter shuru hua.</p></article>
+      </div>
+    </section>
+
+    <section class="section hidden-section">
+      <p class="eyebrow">THE LITTLE THINGS</p>
+      <h2>Why you are so <em>important to me.</em></h2>
+      <p class="section-lead">Kuch baatein hain jo shayad main roz nahi bolta, par tumhare baare mein sochta zaroor hoon.</p>
+      <div class="reasons-grid">
+        <button class="reason-card" data-message="Tumhari puppy eyes aur woh innocence… kabhi-kabhi bina kuch kahe hi mera dil pighla deti hain.">🥺<span>Your puppy eyes</span><small>tap to read</small></button>
+        <button class="reason-card" data-message="Tumhara befikr hokar mere saath khelna, hasna aur silly si harkatein karna — I never want to lose these little moments.">🧸<span>Your carefree side</span><small>tap to read</small></button>
+        <button class="reason-card" data-message="Aur jab tum bolti ho, “Babuu, aapko pata hai…” toh main chahe kitna bhi busy rahoon, tumhari baat sunna chahta hoon.">💬<span>“Babuu, aapko pata hai…”</span><small>tap to read</small></button>
+        <button class="reason-card" data-message="Tumhara mujhse ladna bhi apna sa lagta hai. Bas itna chahta hoon ki hum ladne ke baad bhi ek doosre ko samajhna na chhodein.">🌻<span>Your little fights</span><small>tap to read</small></button>
+        <button class="reason-card" data-message="Tumhari Chijjiyan! Subah Chijji, shaam Chijji, beech mein bhi Chijji. Meri cute si Chijji-loving Bhaalu. 😂">🍪<span>Chijji obsession</span><small>tap to read</small></button>
+        <button class="reason-card" data-message="Tumhare saath main khud ko halka, khush aur apna sa mehsoos karta hoon. Tum meri life ki bahut important person ho.">❤️<span>Just being you</span><small>tap to read</small></button>
+      </div>
+      <div class="reason-reveal" id="reasonReveal" aria-live="polite">Kisi card par tap karo, meri Bhaalu. ♡</div>
+    </section>
+
+    <section class="section hidden-section" id="gallery">
+      <p class="eyebrow">OUR LITTLE PHOTO ALBUM</p>
+      <h2>Six little pieces of <em>us.</em></h2>
+      <p class="section-lead">Yahan hum apni favourite 6 photos rakhenge. Abhi placeholders hain — baad mein apni pictures add kar dena.</p>
+      <div class="photo-grid">
+        <figure class="polaroid"><img src="photos/photo-1.jpg" alt="Our memory one" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder">♡<small>Our memory 01</small></div><figcaption>Ek yaad jo dil ke paas hai.</figcaption></figure>
+        <figure class="polaroid tilt"><img src="photos/photo-2.jpg" alt="Our memory two" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder">♡<small>Our memory 02</small></div><figcaption>My favourite person.</figcaption></figure>
+        <figure class="polaroid"><img src="photos/photo-3.jpg" alt="Our memory three" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder">♡<small>Our memory 03</small></div><figcaption>Bas tum aur main.</figcaption></figure>
+        <figure class="polaroid tilt"><img src="photos/photo-4.jpg" alt="Our memory four" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder">♡<small>Our memory 04</small></div><figcaption>One for the memories.</figcaption></figure>
+        <figure class="polaroid"><img src="photos/photo-5.jpg" alt="Our memory five" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder">♡<small>Our memory 05</small></div><figcaption>My happy place.</figcaption></figure>
+        <figure class="polaroid tilt"><img src="photos/photo-6.jpg" alt="Our memory six" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder">♡<small>Our memory 06</small></div><figcaption>A little forever.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section hidden-section">
+      <p class="eyebrow">A NOTE FROM YOUR BABUU</p>
+      <h2>To my <em>Moti Bhaalu…</em></h2>
+      <div class="letter">
+        <div class="letter-top">♡ &nbsp; just for you &nbsp; ♡</div>
+        <p>Meri Moti Bhaalu,</p>
+        <p>Kabhi socha nahi tha ki gym mein apne mein rehne wali ek shaant si ladki meri life ka itna important hissa ban jayegi. Ek simple sa “Hey” se shuru hui baat aaj meri favourite memories ka collection ban chuki hai.</p>
+        <p>Mujhe tumhara hasna pasand hai, tumhara befikr hokar mere saath khelna pasand hai, tumhari puppy eyes, tumhari innocence, tumhara ladna — sab. Aur haan, tumhara Chijji ke liye itna pyaar bhi. 😂</p>
+        <p>Mujhe woh late-night calls yaad rahengi, woh pehli meeting, metro station wala hug aur Picnic Spot Park wali first kiss. Lekin sirf bade moments nahi — mujhe tumhare saath ki ordinary si baatein bhi utni hi pyaari lagti hain.</p>
+        <p>Jab tum kehti ho “Babuu, aapko pata hai…” toh main chahta hoon ki tum hamesha mujhse apni har chhoti-badi baat share kar sako. Tumhari baat sunne ke liye, tumhare saath hasne ke liye aur tumhe samajhne ke liye main yahin hoon.</p>
+        <p class="signature">Tumhara Babuu ♡</p>
+      </div>
+    </section>
+
+    <section class="section apology-section hidden-section">
+      <p class="eyebrow">ONE THING I WANT TO SAY</p>
+      <h2>I'm sorry, <em>meri jaan.</em></h2>
+      <div class="story-card">
+        <p>Meri Bhaalu, main jaanta hoon ki mujhse galtiyan hoti hain. Kabhi jaane-anjaane mein main aisi baat keh deta hoon jo tumhe hurt kar jaati hai. Aur sirf “sorry” bol dene se tumhara hurt turant theek nahi ho jaata — ye main samajhta hoon.</p>
+        <p>Main tumhari feelings ko lightly nahi lena chahta. Agar meri kisi baat se tumhe bura laga hai, toh main genuinely sunna aur samajhna chahta hoon. Main apni galti ko justify karne ke bajaye usse sudharne ki koshish karunga.</p>
+        <p>Main perfect nahi hoon, par tumhare saath better communicate karna, tumhari baat dhyaan se sunna aur tumhe respect feel karana meri responsibility hai. Tumhe har baar apna hurt explain karne ki zaroorat na pade — main is par kaam karna chahta hoon.</p>
+        <p class="apology-last">I am really sorry, meri Moti Bhaalu. I love you. ❤️</p>
+      </div>
+      <div class="soft-note">Aur haan… jab tum naraaz hoti ho, main tumhe pyaar se manane, baat karne aur Chijjiyan laane ki poori koshish karunga. Bas tumhari narazgi ko samajhna bhi nahi bhoolunga. ♡</div>
+    </section>
+
+    <section class="final-section section hidden-section">
+      <div class="final-heart">♡</div>
+      <p class="eyebrow">ONE LAST QUESTION</p>
+      <h2>Will You Stay My<br><em>Moti Bhaalu Forever?</em></h2>
+      <p class="final-copy">Chahe kitni bhi Chijjiyan ho, kitni bhi nok-jhok ho… I want to keep choosing you, understanding you and making more memories with you. ❤️</p>
+      <button class="primary-btn" id="yesBtn">Always your Bhaalu? 🧸</button>
+      <p class="yes-message" id="yesMessage" aria-live="polite"></p>
+      <p class="tiny-sign">made with love, by your Babuu ♡</p>
+    </section>
+  </main>
+
+  <footer>just a little world for the girl who means so much ♡</footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
